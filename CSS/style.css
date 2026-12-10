@@ -1,0 +1,154 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.manoUzduotys
+{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.listas
+{
+    display: flex;
+    gap: 20px;
+    min-height: 100px;
+}
+
+.visosUzduotys, .siandien, .veluoja
+{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    flex: 1;
+}
+
+.grupeOne p, .grupeTwo p, .grupeThree p
+{
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+    color: #0f8b8d;
+}
+
+.grupeOne h2, .grupeTwo h2, .grupeThree h2
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #0f172a;
+    margin: 5px;
+}
+
+.table
+{
+    margin-top: 30px;
+    border: 1px solid #e5e7eb;
+    overflow-x: auto;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.taskHeader
+{
+    background-color: #eef1f5;
+}
+
+.taskHeader th
+{
+    padding: 14px 20px;
+    text-align: left;
+
+}
+
+.taskList td
+{
+    padding: 12px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.icon, .iconDanger
+{
+    box-sizing: content-box;
+    width: 32px;
+    height: 32px;
+    background-color: #e6f6f5;
+    color: #0f8b8d;
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.iconDanger
+{
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.today
+{
+    background-color: #fef3c7;
+}
+
+.past
+{
+    background-color: #fee2e2;
+}
+
+.notPast
+{
+    background-color: white;
+}
+
+
+
+@media (max-width: 1000px)
+{
+    body
+    {
+        width: 95%;
+    }
+
+    .listas
+    {
+        flex-direction: column;
+    }
+
+    .visosUzduotys, .siandien, .veluoja
+    {
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 500px)
+{
+    .grupeOne h2, .grupeTwo h2, .grupeThree h2
+    {
+        font-size: 18px;
+    }
+
+    .grupeOne p, .grupeTwo p, .grupeThree p
+    {
+        font-size: 32px;
+    }
+
+    .taskHeader th, .taskList td
+    {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+}
